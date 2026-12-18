@@ -23,9 +23,8 @@ external fonts, or JavaScript CDN is required.
 The browser tab icon reuses the repository's shared `images/favicon.ico`, matching
 the existing project pages.
 
-The Paper and Code buttons below the affiliations are disabled placeholders until
-their destination URLs are available. To enable one, replace its button with an
-anchor using the same `resource-button` class and the confirmed URL.
+The Paper and Code links below the affiliations open the arXiv abstract and
+GitHub repository in new tabs. Both URLs are maintained in `CoDeR.html`.
 
 Open `CoDeR.html` directly or serve the repository with a static HTTP
 server. Use a server with HTTP byte-range support for video seeking.
